@@ -1,35 +1,7 @@
 {
-  "updated_at": "2026-12-12",
-  "total_contributions": 2095,
+  "updated_at": "2026-12-13",
+  "total_contributions": 2111,
   "days": [
-    {
-      "date": "2025-12-07",
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-08",
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-09",
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-10",
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-11",
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-12",
-      "contributionCount": 0
-    },
-    {
-      "date": "2025-12-13",
-      "contributionCount": 0
-    },
     {
       "date": "2025-12-14",
       "contributionCount": 0
@@ -1484,31 +1456,35 @@
     },
     {
       "date": "2026-12-12",
+      "contributionCount": 16
+    },
+    {
+      "date": "2026-12-13",
       "contributionCount": 0
     }
   ],
   "languages": {
-    "Rust": 2258054,
+    "Rust": 2300575,
     "Vue": 1315921,
-    "Dart": 1179859,
+    "Dart": 1196931,
     "Kotlin": 1009899,
-    "Python": 488569,
-    "JavaScript": 450129,
+    "JavaScript": 500213,
+    "Python": 494281,
     "CSS": 228229,
     "Makefile": 138994,
     "PLpgSQL": 133041,
     "TypeScript": 83961,
-    "HTML": 81942,
+    "HTML": 83273,
     "Assembly": 52573,
     "C": 44418,
-    "CMake": 35134,
+    "CMake": 36015,
     "Java": 31118,
     "Shell": 28961,
     "Lua": 19006,
     "PowerShell": 18168,
     "Dockerfile": 9493,
+    "C#": 9118,
     "SCSS": 2217,
-    "C#": 1484,
     "Ruby": 1238,
     "Batchfile": 991
   },
